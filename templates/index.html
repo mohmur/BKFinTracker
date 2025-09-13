@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transaction Entry</title>
+</head>
+<body>
+    <h2>Enter Transaction</h2>
+    <form method="POST">
+        <label>Person/Entity:</label><br>
+        <input type="text" name="person" required><br>
+        <label>Date:</label><br>
+        <input type="date" name="date" required><br>
+        <label>Received:</label><br>
+        <input type="number" step="0.01" name="received"><br>
+        <label>Sent:</label><br>
+        <input type="number" step="0.01" name="sent"><br>
+        <label>Notes:</label><br>
+        <input type="text" name="notes"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    <br>
+    <a href="/view">View Transactions</a>
+</body>
+</html>
